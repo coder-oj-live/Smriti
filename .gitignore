@@ -1,0 +1,48 @@
+# dependencies
+node_modules/
+
+# Expo / build output
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+/ios
+/android
+.kotlin/
+*.apk
+*.aab
+
+# secrets & credentials (never commit)
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+supabase/.temp/
+supabase/.env*
+
+# personal data: real family photos / voice notes
+assets/seed/*.jpg
+assets/seed/*.jpeg
+assets/seed/*.png
+assets/seed/*.m4a
+assets/seed/*.mp3
+
+# misc
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+*.tsbuildinfo
+*.orig.*
+.claude/
+CLAUDE.md
+AGENTS.md

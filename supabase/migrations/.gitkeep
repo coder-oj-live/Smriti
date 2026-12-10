@@ -1,0 +1,2 @@
+# Supabase migrations. Must mirror src/db/schema.ts (WatermelonDB) exactly:
+# patient_profiles, caregiver_profiles, family_entities, game_sessions.
