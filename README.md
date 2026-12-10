@@ -43,7 +43,7 @@ Many elderly people in rural North-East India have no offline, regional-language
 
 ## Roadmap (designed, not built yet)
 
-These appear in our SIH pitch but are **not implemented in this repo**:
+Future plans for the app but are **not implemented in this repo**:
 - Cloud sync to Supabase (SQL migrations for the schema are included in `supabase/migrations/`)
 - SMS safety alerts and a geofence-based wandering safety net
 - Full regional-language coverage via Bhashini, and an ASHA-worker workflow
@@ -77,7 +77,7 @@ Smriti is a hackathon prototype. It is **not a medical device** and does not dia
 
 ## Team
 
-**Team Smriti** (Team ID: SIH26003) — Smart India Hackathon 2026. *(Add member names and roles here.)*
+**Team Smriti** (Team ID: SIH26003) — Smart India Hackathon 2026. *(Members- OJESH DWIVEDI, Aryamaan Upadhyay, Piyush Ranjan Swain, Shambhavi Nandan, Ashmita Parimal, Pradyumn Upadhyay)*
 
 ## License
 
